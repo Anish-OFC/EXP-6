@@ -32,7 +32,6 @@ When the core moves towards one secondary winding, the voltage induced in that w
 
 ## Circuit Diagram
 
-The circuit, Virtual Lab, and graph images below are from the [provided EXP-6 example repository](https://github.com/aathish-16/EXP-6). The readings shown are reference values from that example, not measurements from this repository's own Virtual Lab run.
 
 ![LVDT construction and circuit diagram from the example](https://github.com/user-attachments/assets/4a5d83f9-9521-4f22-8e20-2111b40c09b7)
 
