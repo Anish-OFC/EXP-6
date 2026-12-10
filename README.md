@@ -32,9 +32,9 @@ When the core moves towards one secondary winding, the voltage induced in that w
 
 ## Circuit Diagram
 
-**Paste or draw the LVDT circuit diagram here.**
+The circuit, Virtual Lab, and graph images below are from the [provided EXP-6 example repository](https://github.com/aathish-16/EXP-6). The readings shown are reference values from that example, not measurements from this repository's own Virtual Lab run.
 
-[Blank space for circuit diagram]
+![LVDT construction and circuit diagram from the example](https://github.com/user-attachments/assets/4a5d83f9-9521-4f22-8e20-2111b40c09b7)
 
 ## Procedure
 
@@ -51,41 +51,55 @@ When the core moves towards one secondary winding, the voltage induced in that w
 
 ## Observation Table
 
+The output values below are the example repository's reference readings, not measurements from your own Virtual Lab session.
+
 ### Positive Displacement
 
-| S. No. | Core Displacement (mm) | Output Voltage (V) |
+| S. No. | Core Displacement (mm) | Output Voltage (mV) |
 |---|---|---|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
+| 1 | 1 | +3.79 |
+| 2 | 2 | +7.56 |
+| 3 | 3 | +11.26 |
+| 4 | 4 | +14.88 |
+| 5 | 5 | +18.39 |
+| 6 | 6 | +21.76 |
+| 7 | 7 | +24.95 |
+| 8 | 8 | +27.95 |
+| 9 | 9 | +30.71 |
+| 10 | 10 | +33.22 |
 
 ### Negative Displacement
 
-| S. No. | Core Displacement (mm) | Output Voltage (V) |
+| S. No. | Core Displacement (mm) | Output Voltage (mV) |
 |---|---|---|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
+| 1 | 1 | -3.79 |
+| 2 | 2 | -7.56 |
+| 3 | 3 | -11.26 |
+| 4 | 4 | -14.88 |
+| 5 | 5 | -18.39 |
+| 6 | 6 | -21.76 |
+| 7 | 7 | -24.95 |
+| 8 | 8 | -27.95 |
+| 9 | 9 | -30.71 |
+| 10 | 10 | -33.22 |
 
 ## Virtual Lab Screenshots
 
-**Paste the Virtual Lab setup screenshot here.**
+![Virtual Lab LVDT setup from the example](https://github.com/user-attachments/assets/0a6c24e0-6546-4513-86bd-5660a904ce1b)
 
-[Blank space for screenshot]
+**Positive displacement**
 
-**Paste the output readings screenshot here.**
+![Positive core displacement screenshot from the example](https://github.com/user-attachments/assets/fdb8461b-3664-44a1-ba42-12efe226bd20)
 
-[Blank space for screenshot]
+**Negative displacement**
+
+![Negative core displacement screenshot from the example](https://github.com/user-attachments/assets/47dd15aa-8d56-4c6e-9ae1-4ec1af788524)
 
 ## Model Graph
 
-**Draw or paste the graph of output voltage versus core displacement here.**
+![Positive and negative LVDT characteristic graph from the example](https://github.com/user-attachments/assets/2a384db6-815f-4b3b-9cf9-2f136dd9b56b)
 
-[Blank space for model graph]
+![Additional LVDT characteristic graph from the example](https://github.com/user-attachments/assets/d94fa98a-a229-4a7e-896f-e4c7fc019be5)
 
 ## Calculation
 
@@ -111,7 +125,3 @@ Unit of sensitivity: V/mm.
 ## Result
 
 The characteristics of the LVDT were studied by observing the output voltage for positive and negative core displacements. The output voltage is approximately proportional to displacement within the linear operating range, with a small residual voltage at the null position.
-
-## Notes
-
-[Space for additional notes]
